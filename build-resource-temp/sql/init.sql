@@ -1,0 +1,13 @@
+CREATE TABLE IF NOT EXISTS builds (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  commit_id VARCHAR(40),
+  docker_tag VARCHAR(255),
+  status VARCHAR(20),
+  start_time DATETIME,
+  end_time DATETIME,
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
+
+INSERT INTO builds (commit_id, docker_tag, status)
+VALUES ('a1b2c3d4e5f6a1b2c3d4e5f6a1b2c3d4e5f6a1b2', 'my-app:1.0.0', 'PENDING');

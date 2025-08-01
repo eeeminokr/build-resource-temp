@@ -1,0 +1,46 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.o
+
+# Build and binary folders
+/build/
+/bin/
+
+# Vendor dependencies
+/vendor/
+
+# Go modules
+go.sum
+
+# Logs and temp files
+*.log
+*.tmp
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Docker environment files
+.env
+.env.*
+*.pid
+
+# Docker DB volume data
+mysql-data/
+mysql_data/
+
+# 압축 파일 (제출용 zip 제외)
+*.zip
+!build-resource-temp.zip
